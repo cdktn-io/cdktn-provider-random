@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-random.ephemeralRandomBytes.EphemeralRandomBytes.toHclTerraform">toHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-random.ephemeralRandomBytes.EphemeralRandomBytes.toMetadata">toMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-random.ephemeralRandomBytes.EphemeralRandomBytes.toTerraform">toTerraform</a></code> | Adds this ephemeral resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-random.ephemeralRandomBytes.EphemeralRandomBytes.addDependsOn">addDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-random.ephemeralRandomBytes.EphemeralRandomBytes.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-random.ephemeralRandomBytes.EphemeralRandomBytes.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-random.ephemeralRandomBytes.EphemeralRandomBytes.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
@@ -161,6 +162,20 @@ public toTerraform(): any
 ```
 
 Adds this ephemeral resource to the terraform JSON output.
+
+##### `addDependsOn` <a name="addDependsOn" id="@cdktn/provider-random.ephemeralRandomBytes.EphemeralRandomBytes.addDependsOn"></a>
+
+```typescript
+public addDependsOn(dependency: ITerraformDependable): void
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-random.ephemeralRandomBytes.EphemeralRandomBytes.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-random.ephemeralRandomBytes.EphemeralRandomBytes.getAnyMapAttribute"></a>
 
