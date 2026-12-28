@@ -4,7 +4,9 @@
 
 ### EphemeralRandomBytes <a name="EphemeralRandomBytes" id="@cdktn/provider-random.ephemeralRandomBytes.EphemeralRandomBytes"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/random/3.9.1/docs/ephemeral-resources/bytes random_bytes}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformEphemeralResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/random/3.9.1/docs/ephemeral-resources/bytes | random_bytes}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-random.ephemeralRandomBytes.EphemeralRandomBytes.Initializer"></a>
 
@@ -655,7 +657,7 @@ public readonly length: number;
 
 The number of bytes requested. The minimum value for length is 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/random/3.9.1/docs/ephemeral-resources/bytes#length EphemeralRandomBytes#length}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/random/3.9.1/docs/ephemeral-resources/bytes#length | EphemeralRandomBytes#length}
 
 ---
 

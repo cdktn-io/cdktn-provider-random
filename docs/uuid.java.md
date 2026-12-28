@@ -4,7 +4,9 @@
 
 ### Uuid <a name="Uuid" id="@cdktn/provider-random.uuid.Uuid"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/random/3.9.1/docs/resources/uuid random_uuid}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/random/3.9.1/docs/resources/uuid | random_uuid}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-random.uuid.Uuid.Initializer"></a>
 
@@ -106,7 +108,7 @@ Arbitrary map of values that, when changed, will trigger recreation of resource.
 
 See [the main provider documentation](../index.html) for more information.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/random/3.9.1/docs/resources/uuid#keepers Uuid#keepers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/random/3.9.1/docs/resources/uuid#keepers | Uuid#keepers}
 
 ---
 
@@ -597,7 +599,7 @@ The construct id used in the generated config for the Uuid to import.
 
 The id of the existing Uuid that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/random/3.9.1/docs/resources/uuid#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/random/3.9.1/docs/resources/uuid#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -952,7 +954,7 @@ Arbitrary map of values that, when changed, will trigger recreation of resource.
 
 See [the main provider documentation](../index.html) for more information.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/random/3.9.1/docs/resources/uuid#keepers Uuid#keepers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/random/3.9.1/docs/resources/uuid#keepers | Uuid#keepers}
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### Uuid7 <a name="Uuid7" id="@cdktn/provider-random.uuid7.Uuid7"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/random/3.9.1/docs/resources/uuid7 random_uuid7}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/random/3.9.1/docs/resources/uuid7 | random_uuid7}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-random.uuid7.Uuid7.Initializer"></a>
 
@@ -106,7 +108,7 @@ Arbitrary map of values that, when changed, will trigger recreation of resource.
 
 See [the main provider documentation](../index.html) for more information.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/random/3.9.1/docs/resources/uuid7#keepers Uuid7#keepers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/random/3.9.1/docs/resources/uuid7#keepers | Uuid7#keepers}
 
 ---
 
@@ -597,7 +599,7 @@ The construct id used in the generated config for the Uuid7 to import.
 
 The id of the existing Uuid7 that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/random/3.9.1/docs/resources/uuid7#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/random/3.9.1/docs/resources/uuid7#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -952,7 +954,7 @@ Arbitrary map of values that, when changed, will trigger recreation of resource.
 
 See [the main provider documentation](../index.html) for more information.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/random/3.9.1/docs/resources/uuid7#keepers Uuid7#keepers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/random/3.9.1/docs/resources/uuid7#keepers | Uuid7#keepers}
 
 ---
 
